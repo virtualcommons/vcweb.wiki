@@ -17,5 +17,7 @@
 * Preview message, verify, and then send invitations. Sending emails to over a thousand students takes a long time, the browser will probably time out.
 
 ### Verify Experiment Configuration
+Verify experiment parameterizations - there is a test suite but manual inspection of the participant interface is still needed to ensure that the logic to switch between treatment information displays are working correctly.
 
-### Verify email registration templates
+### Verify Email Templates
+Verify that the emails that are sent out are correct. This includes the experiment registration email (templated at experiment/lighterprints/templates/lighterprints/email/experiment-registration.txt) and customized when registering participants for the experiment.
