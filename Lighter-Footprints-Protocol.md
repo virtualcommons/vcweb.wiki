@@ -20,4 +20,6 @@
 Verify experiment parameterizations - there is a test suite but manual inspection of the participant interface is still needed to ensure that the logic to switch between treatment information displays are working correctly.
 
 ### Verify Email Templates
-Verify that the emails that are sent out are correct. This includes the experiment registration email (templated at experiment/lighterprints/templates/lighterprints/email/experiment-registration.txt) and customized when registering participants for the experiment.
+Verify that the emails that are sent out are correct. This includes the experiment registration email template at `experiment/lighterprints/templates/lighterprints/email/experiment-registration.txt` and customized when registering participants for the experiment with text like the following:
+
+> Thank you for signing up for this online experiment. You have been randomly placed in a group of five participants. Thus this is a group containing you and four other participants. The experiment is about reducing the carbon footprint of some common everyday activities that we all do. You will have a period of five days where you can login to the experiment website and perform virtual actions representing actual behavioral choices one can make to reduce their carbon footprint. Please note that you don’t have to actually perform these actions yourself in the real world. Every (virtual) action has a point score associated with it that represents the carbon emissions saved, and your earnings will depend on the actions of all five people in your group.
