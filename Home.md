@@ -5,6 +5,8 @@ vcweb is a Django framework for developing group experiments, with a design bias
 The core vcweb app provides base templates with Bootstrap that can be used if you want to get an experiment up and running quickly. Existing vcweb experiments use KnockoutJS but we are migrating to Django Rest Framework to provide web APIs over the vcweb data model, consumed by ReactJS. 
 
 ### Data Model
+NOTE: ongoing documentation / work in this area
+
 Each experiment has one or more groups, and each group is comprised of a set of participants. Data for a given experiment is collected at the participant-group level with foreign keys to the participant generating the data, the round in which the data was generated, the group they belonged to in that round, the experiment the data was generated in, the data parameter and value that was generated, and creation and last modified timestamps. Round configuration metadata associated with a given round in the experiment maintains references to all configuration parameters associated with that specific round including that round's sequence number. `RoundConfiguration` metadata belong to an existing `ExperimentConfiguration` object representing a specific experimental treatment.
 
 ### Current efforts
