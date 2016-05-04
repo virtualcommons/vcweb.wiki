@@ -1,8 +1,8 @@
 ## Setup
 
-* [Linux](Linux_Installation)
-* [Mac](Mac_Installation)
-* [Windows](Windows_Installation)
+* [Linux](Linux Installation)
+* [Mac](Mac Installation)
+* [Windows](Windows Installation)
 
 ### Starting the development server
 * Override Django settings in `settings_local.py` and set `DATABASES['default']` to the appropriate database engine. We
