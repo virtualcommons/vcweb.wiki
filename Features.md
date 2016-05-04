@@ -1,4 +1,3 @@
-[TOC]
 ## Experimenter interfaces
 
 vcweb has pre-built experimenter user interfaces for managing experiments, experiment configurations, and subject
