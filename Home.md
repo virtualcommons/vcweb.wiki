@@ -1,4 +1,4 @@
-# Overview
+## Overview
 vcweb is a Django framework for developing group experiments, with a design bias towards collective action experiments (public goods, common pool resources). It provides data models and abstractions for configuring, collecting and managing experiment data and real-time server push via sockjs.
 
 ### Current efforts
