@@ -5,7 +5,7 @@
 * [Windows](Windows Installation)
 
 ### Starting the development server
-* Override Django settings in `settings_local.py` and set `DATABASES['default']` to the appropriate database engine. We
+* Override Django settings in `local.py` and set `DATABASES['default']` to the appropriate database engine. We
 use postgres in development and production.
 * set up the database by running `fab testdata` - this creates and populates a test database
 * Start the local django dev server via `fab server` and visit http://localhost:8000 in your browser. Bind to an external IP address via `fab server:ip=<replace-with-your-ip-address>` 
